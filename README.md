@@ -20,7 +20,7 @@ v2.0 按照实拍国产「弹珠机大师 MARBLE MASTER」真机照片重做。�
 
 参考资料：[上海市文旅局「弹珠礼品机」设备公示](https://whlyj.sh.gov.cn/jqxxgk/20210508/aa0a36ae447344a7a6f3344d5a0dc2ef.html) · [古早味彈珠台玩法（倍率 / 12 条球道 / 拉杆）](https://avunor.com/tables/marbles/zh/) · [江西省文旅厅「包开心弹珠机」公示](http://dct.jiangxi.gov.cn/jxswhhlyt/col/col14525/content/content_1944769187963150336.html) · [Box2D（Erin Catto）](https://github.com/erincatto/box2d)
 
-- 从 [GitHub Releases](https://github.com/heshuren371/lucky-twelve/releases/latest) 下载 `十二灯三维弹珠台-2.4.dmg`（macOS 14+，Apple silicon）。
+- 从 [GitHub Releases](https://github.com/heshuren371/lucky-twelve/releases/latest) 下载 `LuckyTwelve3D-2.4.dmg`（macOS 14+，Apple silicon）。
 - 也可以自己构建：`swift build -c release --product LuckyTwelve3D`，或直接运行 `./scripts/build_app3d.sh`。
 - 存档与 2D 版共用 `~/Library/Application Support/LuckyTwelve/save.json`；打开就直接接着你本地的当前进度与体验珠。
 

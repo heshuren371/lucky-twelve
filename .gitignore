@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+build/
+*.app/
+*.dmg
+*.xcodeproj/
+.swiftpm/
+DerivedData/
+.ptc-repl-*.js
+.ptc-repl-*.ts
